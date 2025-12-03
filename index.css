@@ -1,0 +1,22 @@
+/* .linear{
+    width: 500px;
+    height: 700px;
+    margin: 30px;
+    background-image:linear-gradient(to bottom right, red 20%,yellow 70%,green 90%);
+}
+.radial{
+    width:570px;
+    height: 600px;
+    margin: 70px;
+ background-image: radial-gradient(circle closest-corner at left 30% bottom 20%, red,yellow,green);
+
+} */
+/* .conic{
+    width:570px;
+    height: 600px;
+    margin: 70px;
+background-image: conic-gradient(red 60deg, yellow 180deg, blue 360deg);
+} */
+a:visited{
+    color: purple;
+}
